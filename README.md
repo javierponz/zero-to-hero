@@ -55,7 +55,7 @@ failure. The rubric is in [`framework/method.md`](framework/method.md#2-route--c
 ## Quickstart
 
 ```bash
-git clone https://github.com/ponzgpt/zero-to-hero.git
+git clone https://github.com/javierponz/zero-to-hero.git
 zero-to-hero/bin/zth new proxmox
 ```
 

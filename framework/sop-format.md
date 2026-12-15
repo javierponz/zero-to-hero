@@ -23,7 +23,7 @@ done_when:
 route: Official ISO installer + manual post-install hardening
 verified:
   on: 2026-09-17
-  by: ponzgpt
+  by: javierponz
   env: Intel N100, 16 GB RAM, Proxmox VE 8.2.4
 recheck_every: 90d
 ---
