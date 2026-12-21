@@ -2,7 +2,7 @@
 The Zero to Hero method and its `zth` CLI. `framework/` is the payload `zth install` copies into satellite repos as `.zth/`. Live: https://zero-to-hero.technoir.cloud (README rendered). The method is `framework/method.md`; the SOP contract is `framework/sop-format.md`.
 
 ## Commands
-- Check (before every commit and deploy): `./tests/run.sh`, which must pass on macOS and Linux (CI runs both).
+- Check (before every commit and deploy): `./tests/run.sh`, which must pass on macOS and Linux (CI runs Linux only; run macOS locally).
 - Deploy the page: `./scripts/deploy.sh`
 
 ## Non-negotiables
